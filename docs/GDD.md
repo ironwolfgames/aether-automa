@@ -1,10 +1,4 @@
-That is an excellent next step. A living **Game Design Document (GDD)** is the cornerstone of successful development. It ensures the team is aligned on the mechanics and feature scope.
-
-Based on our final theme, the **Grand Artisan's Commission** (Strategic Contracts + Runic Risk), here is a comprehensive GDD written entirely in Markdown, covering the core systems and the expanded features.
-
----
-
-# 📜 The Grand Artisan's Commission: Game Design Document
+# Aether Automa: Game Design Document
 
 **Theme:** Industrial Fantasy Automation (Rune-Based Mechanics)
 **Target Audience:** Intelligent 11-12 year olds / Automation & Strategy fans.
